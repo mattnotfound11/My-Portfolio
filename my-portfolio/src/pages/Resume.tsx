@@ -133,6 +133,7 @@ export function Resume() {
         </section>
       </Reveal>
 
+      {LEARNING.length > 0 && (
       <Reveal>
         <section className="resume-sec">
           <h2 className="sec-label">Currently studying</h2>
@@ -147,6 +148,7 @@ export function Resume() {
           </ul>
         </section>
       </Reveal>
+      )}
 
       <p className="print-only print-foot">References available on request.</p>
     </div>

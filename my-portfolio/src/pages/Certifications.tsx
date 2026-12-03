@@ -13,8 +13,8 @@ export function Certifications() {
   return (
     <div className="page page--wide">
       <PageHead title="certifications">
-        {String(CERTIFICATES.length).padStart(2, '0')} credentials across AI, design, networking, and engineering
-        fundamentals — course certifications plus one regional AI conference.
+        {String(CERTIFICATES.length).padStart(2, '0')} credentials across AI, data, design, networking, and engineering
+        fundamentals — course certifications plus two conference certificates of attendance.
       </PageHead>
 
       {CERT_TOPICS.map((topic) => {
@@ -34,6 +34,7 @@ export function Certifications() {
         );
       })}
 
+      {LEARNING.length > 0 && (
       <Reveal>
         <section className="cert-group">
           <h2 className="sec-label">In progress</h2>
@@ -49,6 +50,7 @@ export function Certifications() {
           </div>
         </section>
       </Reveal>
+      )}
 
       <CertViewer cert={cert} onClose={() => setCert(null)} />
     </div>

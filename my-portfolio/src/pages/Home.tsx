@@ -211,6 +211,7 @@ export function Home() {
         </Reveal>
       </section>
 
+      {LEARNING.length > 0 && (
       <section className="sec">
         <Reveal>
           <SectionHead n="06" title="currently studying" />
@@ -228,10 +229,11 @@ export function Home() {
           </div>
         </Reveal>
       </section>
+      )}
 
       <section className="sec">
         <Reveal>
-          <SectionHead n="07" title="gear" to="/gear" more="all gear" />
+          <SectionHead n={LEARNING.length > 0 ? '07' : '06'} title="gear" to="/gear" more="all gear" />
           <div className="gear-grid gear-grid--home">
             {GEAR.map((g) => (
               <GearCard key={g.id} item={g} compact />
@@ -244,7 +246,7 @@ export function Home() {
         <Reveal>
           <div className="sec-head">
             <h2 className="sec-title">
-              <span className="sec-n">08</span> — github
+              <span className="sec-n">{LEARNING.length > 0 ? '08' : '07'}</span> — github
             </h2>
             <a href={PROFILE.github} target="_blank" rel="noopener noreferrer" className="sec-more">
               @{PROFILE.githubHandle} ↗

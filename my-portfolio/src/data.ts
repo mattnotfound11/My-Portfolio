@@ -305,7 +305,7 @@ export type Certificate = {
   /** Badge wording. Attendance records say so plainly rather than posing as skills certs. */
   kind?: 'Verified' | 'Attended';
   /** Topic heading on the Certifications page. */
-  topic: 'AI' | 'Engineering' | 'Design' | 'Networking & Security';
+  topic: 'AI & Data' | 'Engineering' | 'Design' | 'Networking & Security';
   /** Issuer logo shown on the card. */
   logo: string;
   /** Scan of the certificate itself, cropped free of verification codes. */
@@ -318,8 +318,20 @@ export type Certificate = {
 
 export const CERTIFICATES: Certificate[] = [
   {
+    id: 'aws-ai-practitioner',
+    topic: 'AI & Data',
+    logo: '/assets/issuers/tesda.png',
+    image: '/assets/certificates/aws-ai-practitioner.jpg',
+    issuer: 'TESDA Online Program',
+    name: 'AWS Certified AI Practitioner (AIF-C01)',
+    year: '2026',
+    description:
+      'Course completion through the TESDA Online Program, covering the AIF-C01 syllabus: AI and machine learning fundamentals, generative AI and foundation models, responsible AI, and security and governance on AWS.',
+    meta: ['Course completion', 'Completed 30 Nov 2026'],
+  },
+  {
     id: 'aws',
-    topic: 'AI',
+    topic: 'AI & Data',
     logo: '/assets/issuers/udacity.png',
     image: '/assets/certificates/aws-ai-ml-scholars.jpg',
     issuer: 'Udacity × AWS',
@@ -336,7 +348,7 @@ export const CERTIFICATES: Certificate[] = [
   },
   {
     id: 'mcp',
-    topic: 'AI',
+    topic: 'AI & Data',
     logo: '/assets/issuers/scrimba.png',
     image: '/assets/certificates/mcp.jpg',
     issuer: 'Scrimba',
@@ -345,6 +357,18 @@ export const CERTIFICATES: Certificate[] = [
     description:
       'How MCP lets AI models talk to external tools and data sources through a standard interface — servers, clients, tools, and resources.',
     meta: ['12 lessons'],
+  },
+  {
+    id: 'data-analytics',
+    topic: 'AI & Data',
+    logo: '/assets/issuers/cisco.png',
+    image: '/assets/certificates/data-analytics-essentials.jpg',
+    issuer: 'Cisco Networking Academy',
+    name: 'Data Analytics Essentials',
+    year: '2026',
+    description:
+      'The foundations of working with data: how data is collected and prepared, how it is analysed, and how findings are turned into something a decision can be made from.',
+    meta: ['Completed 27 Nov 2026'],
   },
   {
     id: 'ui',
@@ -409,8 +433,20 @@ export const CERTIFICATES: Certificate[] = [
     meta: ['Verified badge', 'Completed 04 Nov 2026'],
   },
   {
+    id: 'microsoft-security',
+    topic: 'Networking & Security',
+    logo: '/assets/issuers/tesda.png',
+    image: '/assets/certificates/microsoft-security-fundamentals.jpg',
+    issuer: 'TESDA Online Program',
+    name: 'Microsoft Cybersecurity: Security, Compliance, and Identity Fundamentals',
+    year: '2026',
+    description:
+      'Core security, compliance, and identity concepts in the Microsoft ecosystem: threat protection, access and identity management, and how organisations meet compliance obligations.',
+    meta: ['Course completion', 'Completed 30 Nov 2026'],
+  },
+  {
     id: 'ai-fest',
-    topic: 'AI',
+    topic: 'AI & Data',
     logo: '/assets/issuers/ai-fest.png',
     image: '/assets/certificates/ai-fest.jpg',
     issuer: '2026 AI Fest · DOST VI',
@@ -419,6 +455,19 @@ export const CERTIFICATES: Certificate[] = [
     description:
       'Regional AI conference in Iloilo City organised by DOST Region VI with DICT, DTI, and the Iloilo Business Club. Attended as a delegate of ITSA.',
     meta: ['Certificate of Appearance', 'Iloilo City', '04 Aug 2026'],
+    kind: 'Attended',
+  },
+  {
+    id: 'aws-community-day',
+    topic: 'AI & Data',
+    logo: '/assets/issuers/awsug.png',
+    image: '/assets/certificates/aws-community-day.jpg',
+    issuer: 'AWS User Group Philippines',
+    name: 'AWS Community Day PH — Build, Break, Repeat',
+    year: '2026',
+    description:
+      'Participated in the online second day of AWS Community Day Philippines 2026, organised by the AWS User Group Philippines under the theme “Build, Break, Repeat”.',
+    meta: ['Certificate of Participation', 'Online · Day 2', '23 Aug 2026'],
     kind: 'Attended',
   },
 ];
@@ -434,15 +483,7 @@ export type Learning = {
 };
 
 /** In progress — deliberately NOT listed among earned credentials. */
-export const LEARNING: Learning[] = [
-  {
-    id: 'htb',
-    logo: '/assets/issuers/htb.png',
-    issuer: 'Hack The Box',
-    name: 'HTB Academy — Intro',
-    note: 'Hands-on offensive security fundamentals: reconnaissance, common vulnerabilities, and how attackers actually think.',
-  },
-];
+export const LEARNING: Learning[] = [];
 
 /* ── Education ─────────────────────────────────────────── */
 
@@ -554,7 +595,7 @@ export const PRODUCTS: Product[] = [
   },
 ];
 
-export const CERT_TOPICS: Certificate['topic'][] = ['AI', 'Engineering', 'Design', 'Networking & Security'];
+export const CERT_TOPICS: Certificate['topic'][] = ['AI & Data', 'Engineering', 'Design', 'Networking & Security'];
 
 /* ── Experience ────────────────────────────────────────── */
 
